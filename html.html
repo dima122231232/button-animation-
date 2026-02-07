@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAP button</title>
+
+    <link rel="stylesheet" href="css.css">
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <!-- <script src="https://unpkg.com/gsap@3/dist/CustomEase.min.js"></script> -->
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 13 13">
+        <path d="M12.707 1C12.707 0.447715 12.2593 2.00008e-07 11.707 -5.28728e-08L2.70703 7.47917e-07C2.15475 4.10743e-07 1.70703 0.447716 1.70703 1C1.70703 1.55228 2.15475 2 2.70703 2L10.707 2L10.707 10C10.707 10.5523 11.1547 11 11.707 11C12.2593 11 12.707 10.5523 12.707 10L12.707 1ZM0.707031 12L1.41414 12.7071L12.4141 1.70711L11.707 1L10.9999 0.292894L-7.55191e-05 11.2929L0.707031 12Z" fill="currentColor"/>
+    </symbol>
+</svg>
+    
+
+    <section class="hero">
+        <a href="/gogle">
+            <button class="button button--lime" data-text="Get Free Consultation">
+                <span class="button-text">Get Free Consultation</span>
+                <div class="button__icon">
+                    <div class="button__icon-svg">
+                        <svg class="arrow" viewBox="0 0 13 13" aria-hidden="true"><use href="#icon-arrow" xlink:href="#icon-arrow"></use></svg>
+                        <svg class="arrow" viewBox="0 0 13 13" aria-hidden="true"><use href="#icon-arrow" xlink:href="#icon-arrow"></use></svg>
+                    </div>
+                </div>
+            </button>
+        </a>
+        
+        <!-- YOUR BUTTON -->
+        <a href="https://final.easy.gr/el/domains" >
+            <button class="button btn btn-primary filled mr-2" data-text="Ξεκίνα με ένα Domain">
+                <span class="button-text">Ξεκίνα με ένα Domain</span>
+                <div class="button__icon">
+                    <div class="button__icon-svg">
+                        <svg class="arrow" viewBox="0 0 13 13" aria-hidden="true"><use href="#icon-arrow" xlink:href="#icon-arrow"></use></svg>
+                        <svg class="arrow" viewBox="0 0 13 13" aria-hidden="true"><use href="#icon-arrow" xlink:href="#icon-arrow"></use></svg>
+                    </div>
+                </div>
+            </button>
+        </a>
+    <!-- YOUR BUTTON -->
+    </section>
+
+<script src="js.js"></script>
+
+</body>
+</html>
